@@ -1,10 +1,10 @@
 # Project: Baxter
-## Rover Clone (https://www.rover.com/)
-## by Dae Kim
+Rover Clone (https://www.rover.com/)
+by Dae Kim
 
-## Summary: Rover is an app that allows users to search, find, and hire verified/approved dog sitters/walkers in their respective areas. 
+Summary: Rover is an app that allows users to search, find, and hire verified/approved dog sitters/walkers in their respective areas. 
 
-## Key Feature Set:
+### Key Feature Set:
 1. New account creation, login, and guest/demo login
 2. A production README
 3. Hosting on Heroku
