@@ -14,12 +14,12 @@
 **Note**: All other components are rendered inside of MainPage
 
 ## Session
-   * SessionFormContainer + SessionForm
-      * Route: /#/login and /#/signup
-         * State: errors.login
+ * SessionFormContainer + SessionForm
+   * Route: /#/login and /#/signup
+   * State: errors.login
 
 ## Sitters
-   * SitterIndexContainer + SitterIndex
+ * SitterIndexContainer + SitterIndex
    * Route: /#/feed
    * State: sitters, users
    * Components:
@@ -39,7 +39,7 @@
          * State: sitters[:id], users[:id], ui *SitterShowContainer
 
 ## Messaging
-   * MessagesFormContainer + MessagesForm
+ * MessagesFormContainer + MessagesForm
    * Route: /#/users/users[:id]/feed
    * State: messages, users
    * Components:
