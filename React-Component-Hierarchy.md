@@ -1,11 +1,11 @@
-# Functional Component Hierarchy
+## Functional Component Hierarchy
   * Root
      * App
          * NavBar
          * MainPage
          * Footer
 
-# NavBar
+## NavBar
    * NavBar
       * Components:
          * SessionButtonsContainer + SessionButtons
@@ -13,11 +13,11 @@
 
 **Note**: All other components are rendered inside of MainPage
 
-# Session
+## Session
    * SessionFormContainer + SessionForm
       * Route: /#/login and /#/signup
          * State: errors.login
 
-# Sitters
+## Sitters
 
-# Messaging
+## Messaging
