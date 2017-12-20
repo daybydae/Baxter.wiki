@@ -26,17 +26,14 @@
       * SitterIndexItem
          * State: sitters[:id], users[:id], ui *SitterShowContainer
 
-   * Route: /#/feed
-   * State: sitters, users
+   * Route: /#/sitters/:sitterId
+   * State: sitters[:id], users[:id], ui
    * Components:
-      * SitterIndexItem
-         * State: sitters[:id], users[:id], ui *SitterShowContainer
+      * Messages
+         * State: sitters[:id], users[:id], messages, ui *SitterMessagesFormContainer
 
-   * Route: /#/feed
-   * State: sitters, users
-   * Components:
-      * SitterIndexItem
-         * State: sitters[:id], users[:id], ui *SitterShowContainer
+   * Route: /#/sitters/:sitterId/messages
+   * State: sitters[:id], users[:id], ui
 
 ## Messaging
  * MessagesFormContainer + MessagesForm
