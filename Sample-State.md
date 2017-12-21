@@ -3,43 +3,181 @@
     sitters: {
       1: {
         id: 1,
-        sittername: "Harry Henderson",
-        author_id: 11,
-        reviews: [1,5]
-        // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_favorite: false
+        sittername: "",
+        reviews: [],
+        rates: ,
+        description: ,
+        img_url: ,
+        verified: true,
+        current_user_favorite: false,
+        location: ,
       },
       2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25,
-        likes: 45,
-        current_user_likes: true
+        id: 1,
+        sittername: "",
+        reviews: [],
+        rates: ,
+        description: ,
+        img_url: ,
+        verified: true,
+        current_user_favorite: false,
+        location: ,
       },
       3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
+       id: 1,
+       sittername: ,
+       reviews: [],
+       rates: ,
+       description: ,
+       img_url: ,
+       verified: true,
+       current_user_favorite: false,
+       location: ,
       }
     },
     users: {
       11: {
-        id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
-      }
+       id: 11,
+       username: ,
+       reviews: [],
+       description: ,
+       img_url: ,
+       location: ,
+       pets: {
+           1: {
+               id: 1,
+               dogname: ,
+               breed: ,
+               age: ,
+               sex: ,
+               weight: ,
+               house-trained: true,
+               description: ,
+               img_url: ,
+               location: ,
+           },
+            2: {
+               id: 2,
+               dogname: ,
+               breed: ,
+               age: ,
+               sex: ,
+               weight: ,
+               house-trained: true,
+               description: ,
+               img_url: ,
+               location: ,
+           }
+       }
+      },
       23: {
-        id: 23,
-        username: "blue_parakeet",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+       id: 23,
+       username: ,
+       reviews: [],
+       description: ,
+       img_url: ,
+       location: ,
+       pets: {
+           1: {
+               id: 1,
+               dogname: ,
+               breed: ,
+               age: ,
+               sex: ,
+               weight: ,
+               house-trained: true,
+               description: ,
+               img_url: ,
+               location: ,
+           }
+        }
       },
       25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+       id: 25,
+       username: ,
+       reviews: [],
+       description: ,
+       img_url: ,
+       location: ,
+       pets: {
+           1: {
+               id: 1,
+               dogname: ,
+               breed: ,
+               age: ,
+               sex: ,
+               weight: ,
+               house-trained: true,
+               description: ,
+               img_url: ,
+               location: ,
+           }
+        }
       }
+    }
+  }
+    reviews: {
+      1: {
+        id: 1,
+        booking_id: 2104,
+        sitter_id: ,
+        dog_id: ,
+        user_id: ,
+        description: ,
+        img_url: ,
+        verified: true,
+        location: ,
+      },
+      2: {
+        id: 2,
+        booking_id: 11,
+        sitter_id: ,
+        dog_id: ,
+        user_id: ,
+        description: ,
+        img_url: ,
+        verified: true,
+        location: ,
+      },
+      3: {
+        id: 3,
+        booking_id: 202,
+        sitter_id: ,
+        dog_id: ,
+        user_id: ,
+        description: ,
+        img_url: ,
+        verified: true,
+        location: ,
+      }
+    },
+  bookings: {
+    1: {
+      id: 1,
+      sitter_id: ,
+      dog_id: ,
+      user_id: ,
+      rate: ,
+      dates: ,
+      location: ,
+    },
+    2: {
+      id: 1,
+      sitter_id: ,
+      dog_id: ,
+      user_id: ,
+      rate: ,
+      dates: ,
+      location: ,
+    },
+    3: {
+      id: 1,
+      sitter_id: ,
+      dog_id: ,
+      user_id: ,
+      rate: ,
+      dates: ,
+      location: ,
     }
   },
   ui: {
@@ -47,11 +185,28 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
   },
   session: {
-    id: 57,
-    username: "blue_hawk",
-    img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+    id: 23,
+       username: ,
+       reviews: [],
+       description: ,
+       img_url: ,
+       location: ,
+       pets: {
+           1: {
+               id: 1,
+               dogname: ,
+               breed: ,
+               age: ,
+               sex: ,
+               weight: ,
+               house-trained: true,
+               description: ,
+               img_url: ,
+               location: ,
+      }
+    }
   }
-}```
+}
+```
