@@ -38,84 +38,89 @@
     users: {
       11: {
        id: 11,
+       dog_id: 1
        username: ,
        reviews: [],
        description: ,
        img_url: ,
        location: ,
-       pets: {
-           1: {
-               id: 1,
-               dogname: ,
-               breed: ,
-               age: ,
-               sex: ,
-               weight: ,
-               house-trained: true,
-               description: ,
-               img_url: ,
-               location: ,
-           },
-            2: {
-               id: 2,
-               dogname: ,
-               breed: ,
-               age: ,
-               sex: ,
-               weight: ,
-               house-trained: true,
-               description: ,
-               img_url: ,
-               location: ,
-           }
        }
       },
       23: {
        id: 23,
+       dog_id: 2,
        username: ,
        reviews: [],
        description: ,
        img_url: ,
        location: ,
-       pets: {
-           1: {
-               id: 1,
-               dogname: ,
-               breed: ,
-               age: ,
-               sex: ,
-               weight: ,
-               house-trained: true,
-               description: ,
-               img_url: ,
-               location: ,
-           }
-        }
       },
       25: {
        id: 25,
+       dog_id: 3,
        username: ,
        reviews: [],
        description: ,
        img_url: ,
        location: ,
-       pets: {
-           1: {
-               id: 1,
-               dogname: ,
-               breed: ,
-               age: ,
-               sex: ,
-               weight: ,
-               house-trained: true,
-               description: ,
-               img_url: ,
-               location: ,
-           }
-        }
       }
     }
-  }
+  },
+  pets: {
+      1: {
+        id: 1,
+        owner_id: 11,
+        dogname: ,
+        breed: ,
+        age: ,
+        sex: ,
+        weight: ,
+        house-trained: true,
+        description: ,
+        img_url: ,
+        location: ,
+      },
+       2: {
+          id: 2,
+          owner_id: 11,
+          dogname: ,
+          breed: ,
+          age: ,
+          sex: ,
+          weight: ,
+          house-trained: true,
+          description: ,
+          img_url: ,
+          location: ,
+      },
+        3: {
+            id: 3,
+            owner_id: 23,
+            dogname: ,
+            breed: ,
+            age: ,
+            sex: ,
+            weight: ,
+            house-trained: true,
+            description: ,
+            img_url: ,
+            location: ,
+        }
+       },
+         4: {
+             id: 4,
+             owner_id: 25,
+             dogname: ,
+             breed: ,
+             age: ,
+             sex: ,
+             weight: ,
+             house-trained: true,
+             description: ,
+             img_url: ,
+             location: ,
+         }
+        }
     reviews: {
       1: {
         id: 1,
@@ -188,25 +193,12 @@
   },
   session: {
     id: 23,
-       username: ,
-       reviews: [],
-       description: ,
-       img_url: ,
-       location: ,
-       pets: {
-           1: {
-               id: 1,
-               dogname: ,
-               breed: ,
-               age: ,
-               sex: ,
-               weight: ,
-               house-trained: true,
-               description: ,
-               img_url: ,
-               location: ,
-      }
-    }
-  }
+    username: ,
+    reviews: [],
+    description: ,
+    img_url: ,
+    location: ,
+   }
+ }
 }
 ```
