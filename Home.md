@@ -1,4 +1,4 @@
-Welcome to the Baxter wiki!
+# Welcome to the Baxter wiki!
 
 * [MVP List](https://github.com/daybydae/Baxter/wiki/MVP-List)
 * [React Component Hierarchy](https://github.com/daybydae/Baxter/wiki/React-Component-Hierarchy)
