@@ -26,23 +26,6 @@
 * created_at: datetime; not null
 * updated_at: datetime; not null
 
-### reviews 
-#### column name: data type;  details 
-* id:  integer; not null, primary key
-* user_id: integer; not null, indexed, foreign key
-* sitter_id: integer; not null, indexed, foreign key
-* booking_id: integer; not null, indexed, foreign key
-* rating: integer; not null
-* description: text; not null
-* created_at: datetime; not null
-* updated_at: datetime; not null
-
-<br></br>
-* user_id references users
-* sitter_id references sitters
-* booking_id references bookings
-* index on [:sitter_id, :user_id, booking_id], unique: true
-
 ### bookings
 #### column name: data type;  details 
 * id:  integer; not null, primary key
