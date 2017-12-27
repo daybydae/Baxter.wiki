@@ -4,7 +4,6 @@
       1: {
         id: 1,
         sittername: "",
-        reviews: [],
         rates: ,
         description: ,
         img_url: ,
@@ -15,7 +14,6 @@
       2: {
         id: 1,
         sittername: "",
-        reviews: [],
         rates: ,
         description: ,
         img_url: ,
@@ -26,7 +24,6 @@
       3: {
        id: 1,
        sittername: ,
-       reviews: [],
        rates: ,
        description: ,
        img_url: ,
@@ -40,7 +37,6 @@
        id: 11,
        username: ,
        email: ,
-       reviews: [],
        description: ,
        img_url: ,
        address: ,
@@ -50,7 +46,6 @@
        id: 23,
        username: ,
        email: ,
-       reviews: [],
        description: ,
        img_url: ,
        address: ,
@@ -59,42 +54,9 @@
        id: 25,
        username: ,
        email: ,
-       reviews: [],
        description: ,
        img_url: ,
        address: ,
-      }
-    },
-    reviews: {
-      1: {
-        id: 1,
-        booking_id: 2104,
-        sitter_id: ,
-        user_id: ,
-        description: ,
-        img_url: ,
-        verified: true,
-        location: ,
-      },
-      2: {
-        id: 2,
-        booking_id: 11,
-        sitter_id: ,
-        user_id: ,
-        description: ,
-        img_url: ,
-        verified: true,
-        location: ,
-      },
-      3: {
-        id: 3,
-        booking_id: 202,
-        sitter_id: ,
-        user_id: ,
-        description: ,
-        img_url: ,
-        verified: true,
-        location: ,
       }
     },
   bookings: {
@@ -137,7 +99,6 @@
   session: {
     id: 23,
     username: ,
-    reviews: [],
     description: ,
     img_url: ,
     location: ,
