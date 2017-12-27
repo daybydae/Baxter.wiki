@@ -42,6 +42,7 @@
 * id:  integer; not null, primary key
 * sitter_id: integer; not null, indexed, foreign key
 * user_id: integer; not null, indexed, foreign key
+* rate: integer; not null, 
 * start_date: datetime; not null
 * end_date: datetime; not nul
 * created_at: datetime; not null
