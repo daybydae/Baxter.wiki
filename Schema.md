@@ -1,15 +1,42 @@
 # Database Schema
 
-users 
-* column name  data type  details 
-* id
-
-
+### users 
+#### column name: data type;  details 
+* id:  integer; not null, primary key
+* username: string; not null, indexed
+* email: string; not null, indexed, unique
+* image_url: string; not null
+* password_digest: string; not null
+* session_token: string; not null, indexed, unique
+* created_at: datetime; not null
+* updated_at: datetime; not null
 
 sitters
-
+#### column name: data type;  details 
+* id:  integer; not null, primary key
+* sittername: string; not null, indexed
+* image_url: string; not null
+* price: integer; not null
+* description: text; not null
+* created_at: datetime; not null
+* updated_at: datetime; not null
 
 reviews 
-
+#### column name: data type;  details 
+* id:  integer; not null, primary key
+* user_id: integer; not null, indexed, foreign key
+* sitter_id: integer; not null, indexed, foreign key
+* rating: integer; not null
+* description: text; not null
+* created_at: datetime; not null
+* updated_at: datetime; not null
 
 bookings
+#### column name: data type;  details 
+* id:  integer; not null, primary key
+* sitter_id: integer; not null, indexed, foreign key
+* user_id: integer; not null, indexed, foreign key
+* start_date: datetime; not null
+* end_date: datetime; not nul
+* created_at: datetime; not null
+* updated_at: datetime; not null
