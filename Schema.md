@@ -19,7 +19,7 @@
 * sittername: string; not null, indexed
 * location: string; not null, indexed
 * image_url: string; not null
-* price: integer; not null
+* rates: integer; not null
 * description: text; not null
 * verified: boolean; not null
 * current_user_favorite: boolean; default: false
