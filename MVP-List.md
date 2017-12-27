@@ -3,13 +3,14 @@ Rover Clone (https://www.rover.com/)
 by Dae Kim
 
 Summary: Rover is an app that allows users to search, find, and hire verified/approved pet sitters/walkers in their respective areas. 
+My clone will only serve users who need dog-sitting services.
 
 ### Key Feature Set:
 1. New account creation, login, and guest/demo login
 2. A production README
 3. Hosting on Heroku
 4. Feature 1: Profile for each user 
-   * Users have a private dashboard of their pets and their "Favorite" sitters and walkers 
+   * Users have a private dashboard of their dogs and their "Favorite" sitters 
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
@@ -19,7 +20,7 @@ Summary: Rover is an app that allows users to search, find, and hire verified/ap
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
 6. Feature 3: Search Sitters by location & availability with Google Maps on search
-   * Users can search for approved pet sitters/walkers by different criteria (ie. availability, price, location, etc)
+   * Users can search for approved dog sitters by different criteria (ie. availability, price, location, etc)
    * Google Maps integration 
    * Adequate styling
    * Smooth, bug-free navigation
