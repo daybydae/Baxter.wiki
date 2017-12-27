@@ -11,7 +11,7 @@
 * created_at: datetime; not null
 * updated_at: datetime; not null
 
-sitters
+### sitters
 #### column name: data type;  details 
 * id:  integer; not null, primary key
 * sittername: string; not null, indexed
@@ -21,7 +21,7 @@ sitters
 * created_at: datetime; not null
 * updated_at: datetime; not null
 
-reviews 
+### reviews 
 #### column name: data type;  details 
 * id:  integer; not null, primary key
 * user_id: integer; not null, indexed, foreign key
@@ -31,7 +31,7 @@ reviews
 * created_at: datetime; not null
 * updated_at: datetime; not null
 
-bookings
+### bookings
 #### column name: data type;  details 
 * id:  integer; not null, primary key
 * sitter_id: integer; not null, indexed, foreign key
