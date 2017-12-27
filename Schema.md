@@ -36,6 +36,8 @@
 * description: text; not null
 * created_at: datetime; not null
 * updated_at: datetime; not null
+
+
 <br></br>
 * user_id references users
 * sitter_id references sitters
@@ -52,6 +54,8 @@
 * end_date: datetime; not nul
 * created_at: datetime; not null
 * updated_at: datetime; not null
+
+
 <br></br>
 * user_id references users
 * sitter_id references sitters
