@@ -37,6 +37,7 @@
 * created_at: datetime; not null
 * updated_at: datetime; not null
 
+
 * user_id references users
 * sitter_id references sitters
 * booking_id references bookings
@@ -52,6 +53,7 @@
 * end_date: datetime; not nul
 * created_at: datetime; not null
 * updated_at: datetime; not null
+
 
 * user_id references users
 * sitter_id references sitters
