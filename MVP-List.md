@@ -21,8 +21,8 @@ Summary: Rover is an app that allows users to search, find, and hire verified/ap
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
-6. Feature 3: Messaging
-   * Users can privately message sitters of their choice and ask for availability
+6. Feature 3: Booking
+   * Users can book local sitters if available for certain dates
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
@@ -32,5 +32,6 @@ Summary: Rover is an app that allows users to search, find, and hire verified/ap
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
-8. BONUS: Booking
+8. BONUS: Messaging
 9. BONUS: Sitter profiles
+10. BONUS: Dog profiles
