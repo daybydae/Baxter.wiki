@@ -8,7 +8,8 @@
 ## NavBar
    * NavBar
       * Components:
-         * SessionButtonsContainer + SessionButtons
+         * SessionButtonsContainer 
+         * SessionButtons
 
 **Note**: All other components are rendered inside of MainPage
 
@@ -19,20 +20,11 @@
 ## Sitters
  * SitterIndexContainer + SitterIndex
    * Route: /#/feed
-   * State: sitters, users
    * Components:
       * SitterIndexItem
 
-   * Route: /#/sitters/:sitterId
-   * State: sitters[:id], users[:id], ui
-   * Components:
-      * Messages
-
-   * Route: /#/sitters/:sitterId/messages
-
-## Messaging
- * MessagesFormContainer + MessagesForm
+## Booking
+ * BookingsFormContainer + BookingsForm
    * Route: /#/users/users[:id]/feed
-   * State: messages, users
    * Components:
-      * MessagesIndexItem
+      * BookingsIndexItem
