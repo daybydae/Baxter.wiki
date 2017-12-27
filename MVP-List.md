@@ -37,5 +37,4 @@ Summary: Rover is an app that allows users to search, find, and hire verified/ap
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
 9. BONUS: Messaging
-10. BONUS: Sitter profiles
-11. BONUS: Dog profiles
+10. BONUS: Dog profiles
