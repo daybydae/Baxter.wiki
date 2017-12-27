@@ -23,7 +23,15 @@
    * Components:
       * SitterIndexItem
 
-## Booking
+ * ProfileIndexContainer + SitterIndex
+   * Route: /#/sitters/:sitterId
+   * Components:
+      * SitterIndexItem
+
+ * SitterShowContainer + SitterShow
+   * Route: /#/sitters/:sitterId
+
+## Bookings
  * BookingsFormContainer + BookingsForm
    * Route: /#/users/users[:id]/feed
    * Components:
