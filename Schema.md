@@ -6,7 +6,7 @@
 * username: string; not null, indexed
 * email: string; not null, indexed, unique
 * image_url: string; not null
-* description: text; not null
+* description: text
 * password_digest: string; not null
 * session_token: string; not null, indexed, unique
 * created_at: datetime; not null
