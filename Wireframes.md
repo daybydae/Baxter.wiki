@@ -1,6 +1,6 @@
 # Session Form
 ![Sign In](/images/SIGNIN.png)
-![Sign Up](https://docs.google.com/drawings/d/1XNkUkBCqfGBGQJ6nTI5Gsqgx0bl_i8uD3cNUYQ5mnGI/edit)
+
 ***
 Account Show
 
