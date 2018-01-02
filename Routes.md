@@ -24,7 +24,6 @@
 ### Frontend Routes
 * /login
 * /signup
-* /feed - user feed, homepage
 * /users/:userId - user profile
 * /sitters/:sitterId - sitter profile
 * /bookings/:bookingsId - show a specific booking
