@@ -1,5 +1,5 @@
 # Session Form
-![Sign In](/Users/daekim/desktop/Baxter.wiki/images/SIGNIN.png))
+![Sign In](Users/daekim/desktop/Baxter.wiki/images/SIGNIN.png)
 
 ***
 Account Show
