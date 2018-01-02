@@ -97,11 +97,13 @@
     login: ["Incorrect username/password combination"],
   },
   session: {
-    id: 23,
-    username: ,
-    description: ,
-    img_url: ,
-    location: ,
+    currentUser {
+      id: 23,
+      username: ,
+      description: ,
+      img_url: ,
+      location: ,
+    }
    }
  }
 }
