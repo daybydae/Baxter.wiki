@@ -1,6 +1,4 @@
 # Session Form
-
-![Sign In](https://docs.google.com/drawings/d/1UCJRGZhmGDF-o5Xw90dPtJdskiZU6-48FRTOgi5ZtX0/edit)
 ![Sign Up](https://docs.google.com/drawings/d/1XNkUkBCqfGBGQJ6nTI5Gsqgx0bl_i8uD3cNUYQ5mnGI/edit)
 ***
 Account Show
