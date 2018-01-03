@@ -13,7 +13,6 @@
 * DELETE /api/session - log out
 
 **sitters**
-* GET /api/sitters - returns all sitters
 * GET /api/sitters/search - returns all relevant sitters filtered by data/params
 * GET /api/sitters/:id - returns single sitter
 
