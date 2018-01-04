@@ -19,7 +19,7 @@
 * location: string; not null, indexed
 * image_url: string; not null
 * rates: integer; not null
-* description: text; not null
+* description: text
 * verified: boolean; not null
 * current_user_favorite: boolean; default: false
 * created_at: datetime; not null
