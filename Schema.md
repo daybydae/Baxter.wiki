@@ -18,10 +18,11 @@
 * sittername: string; not null
 * location: string; not null, indexed
 * image_url: string; not null
-* rates: integer; not null
+* rates: float; not null
 * description: text
-* verified: boolean; not null
-* current_user_favorite: boolean; default: false
+* lat: float, not null
+* long: float, not null
+
 * created_at: datetime; not null
 * updated_at: datetime; not null
 
@@ -33,6 +34,14 @@
 * rate: integer; not null, 
 * start_date: datetime; not null
 * end_date: datetime; not nul
+* created_at: datetime; not null
+* updated_at: datetime; not null
+
+### favorites
+#### column name: data type;  details 
+* id:  integer; not null, primary key
+* sitter_id: integer; not null, indexed, foreign key
+* user_id: integer; not null, indexed, foreign key
 * created_at: datetime; not null
 * updated_at: datetime; not null
 
