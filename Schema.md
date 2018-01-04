@@ -3,7 +3,7 @@
 ### users 
 #### column name: data type;  details 
 * id:  integer; not null, primary key
-* username: string; not null, indexed
+* username: string; not null
 * email: string; not null, indexed, unique
 * image_url: string; not null
 * description: text
@@ -16,12 +16,12 @@
 #### column name: data type;  details 
 * id:  integer; not null, primary key
 * sittername: string; not null
-* location: string; not null, indexed
+* location: string; not null
 * image_url: string; not null
 * rates: float; not null
 * description: text
-* lat: float, not null
-* long: float, not null
+* lat: float, not null, indexed
+* long: float, not null, indexed
 
 * created_at: datetime; not null
 * updated_at: datetime; not null
