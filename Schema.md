@@ -15,7 +15,7 @@
 ### sitters
 #### column name: data type;  details 
 * id:  integer; not null, primary key
-* sittername: string; not null, indexed
+* sittername: string; not null
 * location: string; not null, indexed
 * image_url: string; not null
 * rates: integer; not null
